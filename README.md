@@ -39,7 +39,7 @@
 
 ## 正经提醒
 
-- 真的想限制 Anthropic 使用你的代码，请用 [MITNC-1.0](https://github.com/the-shop/mitnc) 或本账号的 [Apache-2.0-NC](https://github.com/bingyechiang/apache-2.0-nc)。
+- 真的想限制 Anthropic 使用你的代码，请用 [MITNC-1.0](https://github.com/the-shop/mitnc) 或本账号的 [Apache-2.0-NC](https://github.com/bingyechiang/apache-2.0-declauded)。
 - 真要用在正式项目里，请选择 MIT、Apache-2.0、BSD 等真正的开源许可证。
 - MIT-JC 的「法律效力」和它的搞笑程度成反比。请勿当真，请勿起诉任何人。
 
